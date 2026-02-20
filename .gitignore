@@ -208,9 +208,12 @@ __marimo__/
 
 .venv/
 google_creds.json
+credentials.json
 token_cache.json
 .env
 daily_counter.json
 outreach.log
 data/
 gmail_token.json
+.DS_Store
+launch/com.outreach-pilot.plist

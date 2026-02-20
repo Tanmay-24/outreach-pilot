@@ -9,7 +9,8 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from google.auth.transport.requests import Request
 
 SCOPES = ["https://www.googleapis.com/auth/gmail.send"]
-CREDENTIALS_FILE = Path.home() / "credentials.json"
+_PROJECT_CREDS = Path(__file__).resolve().parent.parent / "credentials.json"
+CREDENTIALS_FILE = _PROJECT_CREDS if _PROJECT_CREDS.exists() else Path.home() / "credentials.json"
 TOKEN_FILE = Path(__file__).resolve().parent.parent / "gmail_token.json"
 
 

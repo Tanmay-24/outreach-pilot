@@ -8,7 +8,7 @@
     <key>ProgramArguments</key>
     <array>
       <string>/bin/bash</string>
-      <string>/Users/tanmaysharma/Desktop/outreach-pilot/startup.sh</string>
+      <string>__PROJECT_DIR__/startup.sh</string>
     </array>
 
     <key>RunAtLoad</key>
@@ -18,9 +18,9 @@
     <false/>
 
     <key>StandardOutPath</key>
-    <string>/Users/tanmaysharma/Desktop/outreach-pilot/outreach.log</string>
+    <string>__PROJECT_DIR__/outreach.log</string>
 
     <key>StandardErrorPath</key>
-    <string>/Users/tanmaysharma/Desktop/outreach-pilot/outreach.log</string>
+    <string>__PROJECT_DIR__/outreach.log</string>
   </dict>
 </plist>

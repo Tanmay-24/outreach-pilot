@@ -14,15 +14,19 @@ SHEET_NAME = os.getenv("SHEET_NAME", "Job Outreach")
 EMAIL_PROVIDER = os.getenv("EMAIL_PROVIDER", "gmail")
 
 # Sending Safety Rules
-MIN_DELAY_MINUTES = 10
-MAX_DELAY_MINUTES = 15
-DAILY_SEND_LIMIT = 25
+MIN_DELAY_MINUTES = int(os.getenv("MIN_DELAY_MINUTES", "10"))
+MAX_DELAY_MINUTES = int(os.getenv("MAX_DELAY_MINUTES", "15"))
+DAILY_SEND_LIMIT = int(os.getenv("DAILY_SEND_LIMIT", "25"))
 
 # Polling
-CHECK_INTERVAL_SECONDS = 300  # 5 minutes
+CHECK_INTERVAL_SECONDS = int(os.getenv("CHECK_INTERVAL_SECONDS", "300"))
 
 # Logging
 LOG_FILE = BASE_DIR / "outreach.log"
 COUNTER_FILE = BASE_DIR / "daily_counter.json"
+
 # Resume
-RESUME_LINK = "https://drive.google.com/file/d/1gK4L2lks2JmH4P7nFbCKDSYMutOwRXYm/view?usp=sharing"
+RESUME_LINK = os.getenv(
+    "RESUME_LINK",
+    "https://drive.google.com/file/d/1gK4L2lks2JmH4P7nFbCKDSYMutOwRXYm/view?usp=sharing",
+)
