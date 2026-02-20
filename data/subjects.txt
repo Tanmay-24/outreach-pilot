@@ -1,0 +1,7 @@
+ My startup got acquired. Here's what I built. 
+ I've shipped AI to 100+ users. Not in a notebook. In production.
+ The AI engineer whose company got acquired (and kept building)
+ AI/ML Engineer. Production-grade. Ready to build at {company}.
+ I don't build just models. I build things that stay running at 3am.
+ Figured I'd just send this instead of waiting for a job post
+You probably get a lot of these. This one's different.

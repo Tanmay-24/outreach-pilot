@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+.venv/
+google_creds.json
+token_cache.json
+.env
+daily_counter.json
+outreach.log
+data/
+gmail_token.json
