@@ -49,10 +49,10 @@ def main():
 
             subject = template.generate_subject(row.get("Company", ""))
             print(f"Row {i+2}: preparing to send to {row.get('Email')} — subject: {subject}")
-            body = template.generate_body(
-                row.get("Name", ""),
-                row.get("Company", "")
-            )
+            if EMAIL_PROVIDER == "gmail":
+                body = template.generate_body(row.get("Name", ""), row.get("Company", ""))
+            else:
+                body = template.generate_body_plain(row.get("Name", ""), row.get("Company", ""))
 
             sent = email_service.send(row.get("Email"), subject, body, dry_run=False)
             if sent:

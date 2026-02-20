@@ -215,5 +215,5 @@ daily_counter.json
 outreach.log
 data/
 gmail_token.json
-.DS_Store
+*.DS_Store
 launch/com.outreach-pilot.plist

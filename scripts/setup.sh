@@ -103,7 +103,7 @@ if [[ "$autostart" =~ ^[Yy]$ ]]; then
 
   mkdir -p "$HOME/Library/LaunchAgents"
   ln -sf "$PLIST_DST" "$PLIST_LINK"
-  launchctl load "$PLIST_LINK" 2>/dev/null || true
+  launchctl load -w "$PLIST_LINK" 2>/dev/null || true
 
   green "✓ LaunchAgent installed and loaded."
   echo "  Plist: $PLIST_DST"
